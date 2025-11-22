@@ -20,10 +20,19 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.learnfi.kasuchatbot"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "823c9c28-f2a2-452f-894d-89e0156cccd9"
+      }
+    },
+    "plugins": [
+      "expo-speech-recognition"
+    ]
   }
 }
